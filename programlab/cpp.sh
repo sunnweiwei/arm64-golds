@@ -11,6 +11,7 @@ if [ -n "${DEVS:-}" ]; then
   apt-get update -qq >/dev/null 2>&1
   for p in $DEVS; do apt-get install -y -qq --no-install-recommends $p >/dev/null 2>&1; done
 fi
+[ -z "${BUILD_DIR:-}" ] || cd "$BUILD_DIR"  # the x86 gold's project inside a multi-project repo (rgf: RGF/)
 touch /tmp/mark; sleep 1
 J=-j16
 root=; for f in CMakeLists.txt meson.build configure configure.ac autogen.sh Makefile makefile; do [ -e "$f" ] && root=1; done
@@ -25,7 +26,7 @@ build() {
   local st=${1:-} cmf= cff= msf= bd=build
   [ -n "$st" ] && { cmf=-DBUILD_SHARED_LIBS=OFF; cff=--disable-shared; msf=-Ddefault_library=static; bd=build-static;
                     make distclean >/dev/null 2>&1; }
-  cm() { cmake -S . -B $bd -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF $cmf >/tmp/log 2>&1 && cmake --build $bd $J >>/tmp/log 2>&1; }
+  cm() { cmake -S . -B $bd -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF $cmf ${CMAKE_FLAGS:-} >/tmp/log 2>&1 && cmake --build $bd $J >>/tmp/log 2>&1; }
   if [ -f CMakeLists.txt ]; then  # the image's cmake can be older than the project asks for: a newer one from PyPI
     cm || { grep -q "or higher is required" /tmp/log && pip3 install -q cmake >/dev/null 2>&1 && hash -r && rm -rf $bd && cm; }
   elif [ -f meson.build ]; then (command -v meson || pip3 install -q meson ninja) >/dev/null 2>&1; meson setup $bd --buildtype=release $msf >/tmp/log 2>&1 && ninja -C $bd >>/tmp/log 2>&1
@@ -47,8 +48,12 @@ export_bins() {
   echo $missing
 }
 mkdir -p /out/cands
-build; status=$?
-missing=$(export_bins "")
-if [ "$missing" -gt 0 ]; then build static; status=$?; missing=$(export_bins static@); fi
+if [ "${STATIC:-}" = 1 ]; then  # the x86 gold carries the project's own library (the image installs no .so of it)
+  build static; status=$?; missing=$(export_bins static@)
+else
+  build; status=$?
+  missing=$(export_bins "")
+  if [ "$missing" -gt 0 ]; then build static; status=$?; missing=$(export_bins static@); fi
+fi
 ls /out/cands | grep -q . || { tail -c 1500 /tmp/log; echo "build status $status, no executable"; exit 3; }
 echo "build status $status"
