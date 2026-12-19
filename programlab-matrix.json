@@ -1,66 +1,12 @@
 [
  {
-  "task": "kimwalisch__primesieve.9a67607",
-  "repo": "kimwalisch/primesieve",
-  "commit": "9a67607d760002a4625dd35df455b9db4335a555",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "knik0__faac.79329ef",
-  "repo": "knik0/faac",
-  "commit": "79329efee51c9d3545bc4c7179b43a23fe350b6b",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "llnl__zfp.f40868a",
-  "repo": "llnl/zfp",
-  "commit": "f40868a6a1c190c802e7d8b5987064f044bf7812",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "mity__md4c.472c417",
-  "repo": "mity/md4c",
-  "commit": "472c417005c2c71b8617de4f7b8d6b30411d78f4",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
- },
- {
   "task": "musicplayerdaemon__ncmpc.63e2c37",
   "repo": "MusicPlayerDaemon/ncmpc",
   "commit": "63e2c3741c1da831c855471e63e041f4d8a6b226",
   "kind": "cpp",
   "devs": "libtool-dev",
   "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "nanomsg__nanomsg.ccd7f20",
-  "repo": "nanomsg/nanomsg",
-  "commit": "ccd7f20c1b756f7041598383baffcdc326246db7",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "standardese__standardese.0b23537",
-  "repo": "standardese/standardese",
-  "commit": "0b23537e235690e01ba7f8362a22d45125e7b675",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1"
+  "extra": "STATIC=1 MESON_FLAGS=--prefix=/usr"
  },
  {
   "task": "twogood__unshield.51de441",
@@ -69,24 +15,6 @@
   "kind": "cpp",
   "devs": "libtool-dev",
   "rust": "",
-  "extra": "STATIC=1"
- },
- {
-  "task": "rgf-team__rgf.3a4b33a",
-  "repo": "RGF-team/rgf",
-  "commit": "3a4b33a524cb1101e0a2599c456bf9ce56132e15",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "BUILD_DIR=RGF"
- },
- {
-  "task": "yhirose__cpp-peglib.c5afb20",
-  "repo": "yhirose/cpp-peglib",
-  "commit": "c5afb20728fb0bd58d2be7246dc90bec67f17b19",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "CMAKE_FLAGS=-DPEGLIB_BUILD_LINT=ON"
+  "extra": "STATIC=1 CMAKE_FLAGS=-DBUILD_STATIC=ON"
  }
 ]

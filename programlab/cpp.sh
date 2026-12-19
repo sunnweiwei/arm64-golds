@@ -29,7 +29,7 @@ build() {
   cm() { cmake -S . -B $bd -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=OFF $cmf ${CMAKE_FLAGS:-} >/tmp/log 2>&1 && cmake --build $bd $J >>/tmp/log 2>&1; }
   if [ -f CMakeLists.txt ]; then  # the image's cmake can be older than the project asks for: a newer one from PyPI
     cm || { grep -q "or higher is required" /tmp/log && pip3 install -q cmake >/dev/null 2>&1 && hash -r && rm -rf $bd && cm; }
-  elif [ -f meson.build ]; then (command -v meson || pip3 install -q meson ninja) >/dev/null 2>&1; meson setup $bd --buildtype=release $msf >/tmp/log 2>&1 && ninja -C $bd >>/tmp/log 2>&1
+  elif [ -f meson.build ]; then (command -v meson || pip3 install -q meson ninja) >/dev/null 2>&1; meson setup $bd --buildtype=release $msf ${MESON_FLAGS:-} >/tmp/log 2>&1 && ninja -C $bd >>/tmp/log 2>&1
   elif [ -x configure ]; then ./configure $cff ${CONFIGURE_FLAGS:-} >/tmp/log 2>&1 &&  # a fresh clone makes every generated file look stale
     make $J ACLOCAL=true AUTOCONF=true AUTOMAKE=true AUTOHEADER=true >>/tmp/log 2>&1
   elif [ -f autogen.sh ]; then sh autogen.sh >/tmp/log 2>&1 && ./configure $cff ${CONFIGURE_FLAGS:-} >>/tmp/log 2>&1 && make $J >>/tmp/log 2>&1
