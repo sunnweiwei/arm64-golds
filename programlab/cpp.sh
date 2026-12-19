@@ -4,6 +4,7 @@ cd /src && { git -c advice.detachedHead=false checkout -q "$2" 2>/dev/null ||
   { git fetch -q origin "$2" && git -c advice.detachedHead=false checkout -q FETCH_HEAD; } ||
   { git fetch -q origin "+refs/pull/*/head:refs/pr/*" && git -c advice.detachedHead=false checkout -q "$2"; }; } || exit 2
 git submodule update -q --init --recursive 2>/dev/null || true
+[ "${NOGIT:-}" = 1 ] && rm -rf .git  # the x86 gold was built from a tree without git (no describe in its version)
 name=$(basename "$1" | tr A-Z a-z)
 # the task image has the gold's runtime libraries; their headers (DEVS: libfoo12 -> libfoo12-dev | libfoo-dev)
 if [ -n "${DEVS:-}" ]; then
@@ -28,10 +29,10 @@ build() {
   if [ -f CMakeLists.txt ]; then  # the image's cmake can be older than the project asks for: a newer one from PyPI
     cm || { grep -q "or higher is required" /tmp/log && pip3 install -q cmake >/dev/null 2>&1 && hash -r && rm -rf $bd && cm; }
   elif [ -f meson.build ]; then (command -v meson || pip3 install -q meson ninja) >/dev/null 2>&1; meson setup $bd --buildtype=release $msf >/tmp/log 2>&1 && ninja -C $bd >>/tmp/log 2>&1
-  elif [ -x configure ]; then ./configure $cff >/tmp/log 2>&1 &&  # a fresh clone makes every generated file look stale
+  elif [ -x configure ]; then ./configure $cff ${CONFIGURE_FLAGS:-} >/tmp/log 2>&1 &&  # a fresh clone makes every generated file look stale
     make $J ACLOCAL=true AUTOCONF=true AUTOMAKE=true AUTOHEADER=true >>/tmp/log 2>&1
-  elif [ -f autogen.sh ]; then sh autogen.sh >/tmp/log 2>&1 && ./configure $cff >>/tmp/log 2>&1 && make $J >>/tmp/log 2>&1
-  elif [ -f configure.ac ]; then autoreconf -fi >/tmp/log 2>&1 && ./configure $cff >>/tmp/log 2>&1 && make $J >>/tmp/log 2>&1
+  elif [ -f autogen.sh ]; then sh autogen.sh >/tmp/log 2>&1 && ./configure $cff ${CONFIGURE_FLAGS:-} >>/tmp/log 2>&1 && make $J >>/tmp/log 2>&1
+  elif [ -f configure.ac ]; then autoreconf -fi >/tmp/log 2>&1 && ./configure $cff ${CONFIGURE_FLAGS:-} >>/tmp/log 2>&1 && make $J >>/tmp/log 2>&1
   else make $J >/tmp/log 2>&1; fi
 }
 # EXPORT PREFIX: every executable the build made that runs here goes out; cpp() keeps the one most like the x86 gold.
