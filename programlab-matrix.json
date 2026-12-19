@@ -1,0 +1,426 @@
+[
+ {
+  "task": "brentp__echtvar.1371c53",
+  "repo": "brentp/echtvar",
+  "commit": "1371c536dd29e132647f2234d67fe56eed2bfbb4",
+  "kind": "rs",
+  "devs": "libtool-dev",
+  "rust": "1.87.0-nightly"
+ },
+ {
+  "task": "certainlach__jrsonnet.b6223e5",
+  "repo": "CertainLach/jrsonnet",
+  "commit": "b6223e51616576686321bfcd3223eb93d86cee5f",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "combine-lab__oarfish.c279df5",
+  "repo": "COMBINE-lab/oarfish",
+  "commit": "c279df55eac421e945d850e16c7523f67c5167fe",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.91.0"
+ },
+ {
+  "task": "dominikwilkowski__cfonts.04e8e4e",
+  "repo": "dominikwilkowski/cfonts",
+  "commit": "04e8e4e666ca33b942ab88f5dd710ccf69d81eb7",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "ekzhang__sshx.5dd5ff9",
+  "repo": "ekzhang/sshx",
+  "commit": "5dd5ff9558e9cb9248baeba02966016755a6fd5f",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "google__magika.6236689",
+  "repo": "google/magika",
+  "commit": "6236689eee514912453b34b8a61a03dc6f25315c",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "ikatson__rqbit.00b9748",
+  "repo": "ikatson/rqbit",
+  "commit": "00b97485160ff5b5aa2b379ea0815d568ec665f0",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.85.1"
+ },
+ {
+  "task": "kamiyaa__joshuto.b8f870f",
+  "repo": "kamiyaa/joshuto",
+  "commit": "b8f870fc328fc5c3f4e010683901a5082a6b0790",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "mainmatter__gerust.9edb51b",
+  "repo": "mainmatter/gerust",
+  "commit": "9edb51be31ce63bd82c962cdb60ee16c738711c3",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "not-an-aardvark__lucky-commit.0000000",
+  "repo": "not-an-aardvark/lucky-commit",
+  "commit": "0000000876876e416982091254f7d7c18c52001b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "oconnor663__bao.19763d7",
+  "repo": "oconnor663/bao",
+  "commit": "19763d70a5bda9402cc37a63e823cd7b9aa7f777",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "paddim8__kalker.e395084",
+  "repo": "PaddiM8/kalker",
+  "commit": "e395084320800d9f9ba1293835b6d868382271e6",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "pamburus__termframe.0ccd232",
+  "repo": "pamburus/termframe",
+  "commit": "0ccd23228ec22c7ad574772efe72de9a0738cf8d",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.93.1"
+ },
+ {
+  "task": "pauljuliusmartinez__jless.21dd610",
+  "repo": "PaulJuliusMartinez/jless",
+  "commit": "21dd6100edb47145bb9570931bec29697bcd0d9b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "pimalaya__himalaya.1b70c4e",
+  "repo": "pimalaya/himalaya",
+  "commit": "1b70c4e0eaa72dee48353f0211e6cc0f0776fe98",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "quarylabs__sqruff.cd01b8d",
+  "repo": "quarylabs/sqruff",
+  "commit": "cd01b8d6fe9c12d41d2e27db04c0bbbaacdedddc",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.96.0"
+ },
+ {
+  "task": "rathole-org__rathole.ebb764a",
+  "repo": "rathole-org/rathole",
+  "commit": "ebb764ae53d7ffe4fcb45f83f7563bec5c74199d",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "rslint__rslint.0d96db3",
+  "repo": "rslint/rslint",
+  "commit": "0d96db3fbc38e93615599bd5feab962f4d867962",
+  "kind": "rs",
+  "devs": "",
+  "rust": "stable"
+ },
+ {
+  "task": "timvisee__prs.707b041",
+  "repo": "timvisee/prs",
+  "commit": "707b0413e6fab07b100f741308eef63c0ddcdbfe",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.88.0"
+ },
+ {
+  "task": "tinysearch__tinysearch.846b114",
+  "repo": "tinysearch/tinysearch",
+  "commit": "846b11480b8a438e6591c61f1483d36db0a38f1e",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "zaghaghi__openapi-tui.0128f31",
+  "repo": "zaghaghi/openapi-tui",
+  "commit": "0128f314c18f0e551930b18419f99de95919f8e5",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0"
+ },
+ {
+  "task": "aide__aide.2278f6b",
+  "repo": "aide/aide",
+  "commit": "2278f6b45fd9fc06859a771e84d44672523a4c18",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "autotrace__autotrace.1a232b2",
+  "repo": "autotrace/autotrace",
+  "commit": "1a232b27818a46a05cd25edec09e2f77c4e9ac01",
+  "kind": "cpp",
+  "devs": "libtool-dev libxml-parser-perl-dev",
+  "rust": ""
+ },
+ {
+  "task": "chokkan__crfsuite.bfb5776",
+  "repo": "chokkan/crfsuite",
+  "commit": "bfb577691e107e96033dc47b31a11e47e686dde9",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "cinemast__libjson-rpc-cpp.ec5ce12",
+  "repo": "cinemast/libjson-rpc-cpp",
+  "commit": "ec5ce12fc9c0299e1454cc002c70218b5a6f005b",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "da-luce__astroterm.5c57195",
+  "repo": "da-luce/astroterm",
+  "commit": "5c571959dbd7ceca95b964e9a92154192bc76a09",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "dirkvdb__ffmpegthumbnailer.cfaf0c5",
+  "repo": "dirkvdb/ffmpegthumbnailer",
+  "commit": "cfaf0c5018aec14e5ecbb687d40b090c2a6a14bd",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "fabianishere__pam_reattach.b144392",
+  "repo": "fabianishere/pam_reattach",
+  "commit": "b144392c7c98631dd074fddc5f9344286587004b",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "github__cmark-gfm.587a12b",
+  "repo": "github/cmark-gfm",
+  "commit": "587a12bb54d95ac37241377e6ddc93ea0e45439b",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "google__cctz.d2f2abd",
+  "repo": "google/cctz",
+  "commit": "d2f2abda066d74c6e110b6be959d50bfb365917a",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "gothenburgbitfactory__timewarrior.8c14b6d",
+  "repo": "GothenburgBitFactory/timewarrior",
+  "commit": "8c14b6d44adc75b7031eb0c25237db842aba37f9",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "grpc__grpc-java.76bb243",
+  "repo": "grpc/grpc-java",
+  "commit": "76bb24329e8bf5f39704eb10d21b9a80befa7c81",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "grzegorzmazur__yacas.afade5b",
+  "repo": "grzegorzmazur/yacas",
+  "commit": "afade5b432c9d602daefe58abfd88bd985d73e51",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "icculus__physfs.eb3383b",
+  "repo": "icculus/physfs",
+  "commit": "eb3383b532c5f74bfeb42ec306ba2cf80eed988c",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "karlstav__cava.15f8986",
+  "repo": "karlstav/cava",
+  "commit": "15f89867908fa66baaaec8d4b9a2d684a329a0fb",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "knik0__faac.79329ef",
+  "repo": "knik0/faac",
+  "commit": "79329efee51c9d3545bc4c7179b43a23fe350b6b",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "libusb__hidapi.d6b2a97",
+  "repo": "libusb/hidapi",
+  "commit": "d6b2a974608dec3b76fb1e36c189f22b9cf3650c",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "mindwerks__wildmidi.345a6dd",
+  "repo": "Mindwerks/wildmidi",
+  "commit": "345a6dd94e89dda34072f1d03eb75180c9bc994f",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "mity__md4c.472c417",
+  "repo": "mity/md4c",
+  "commit": "472c417005c2c71b8617de4f7b8d6b30411d78f4",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "musicplayerdaemon__ncmpc.63e2c37",
+  "repo": "MusicPlayerDaemon/ncmpc",
+  "commit": "63e2c3741c1da831c855471e63e041f4d8a6b226",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "nanomsg__nanomsg.ccd7f20",
+  "repo": "nanomsg/nanomsg",
+  "commit": "ccd7f20c1b756f7041598383baffcdc326246db7",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "notroj__cadaver.9e10bab",
+  "repo": "notroj/cadaver",
+  "commit": "9e10bab67ae7368e8ecd6ef7178468820484f593",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "nu774__fdkaac.057f832",
+  "repo": "nu774/fdkaac",
+  "commit": "057f83220a14a1297559b01e7884d7693a3fce29",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "pypa__abi3audit.456c085",
+  "repo": "pypa/abi3audit",
+  "commit": "456c08519ba13c312a2a4e36cde10652046b461a",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "rgf-team__rgf.3a4b33a",
+  "repo": "RGF-team/rgf",
+  "commit": "3a4b33a524cb1101e0a2599c456bf9ce56132e15",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "sahib__rmlint.2fe7dc8",
+  "repo": "sahib/rmlint",
+  "commit": "2fe7dc80e8b126dbaebad07d4eb9879a2ffc6903",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "saldl__saldl.a1df3c2",
+  "repo": "saldl/saldl",
+  "commit": "a1df3c2aa58b9f6dd8a7263526861dc44a360a0d",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "softmotions__ejdb.bc370d1",
+  "repo": "Softmotions/ejdb",
+  "commit": "bc370d1aab86d5e2b8b15cbd7f804d3bbc6db185",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "tavianator__bfs.605e1f1",
+  "repo": "tavianator/bfs",
+  "commit": "605e1f1046f8d3da2697469cc34699f5db051117",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "temisu__ancient.91107f2",
+  "repo": "temisu/ancient",
+  "commit": "91107f2470c5ad437e5ca11a09460382d3d85178",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "timolassmann__kalign.3e6de1d",
+  "repo": "TimoLassmann/kalign",
+  "commit": "3e6de1df29d111c5fa5beb4c4294ef681978fd23",
+  "kind": "cpp",
+  "devs": "libgomp-dev libgomp1-dev libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "udoprog__c10t.af6c021",
+  "repo": "udoprog/c10t",
+  "commit": "af6c021fec706d9d024dc37e40505968a2f137b7",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ },
+ {
+  "task": "vasi__pixz.573e4a8",
+  "repo": "vasi/pixz",
+  "commit": "573e4a8d2c9cc600ffeb109683d5a5904aa8fa50",
+  "kind": "cpp",
+  "devs": "libtool-dev",
+  "rust": ""
+ }
+]

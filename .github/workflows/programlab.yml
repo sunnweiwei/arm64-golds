@@ -1,0 +1,33 @@
+name: programlab-arm64
+on: workflow_dispatch
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "matrix=$(jq -c . programlab-matrix.json)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: setup
+    runs-on: ubuntu-22.04-arm
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.setup.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build ${{ matrix.task }}
+        env:
+          DEVS: ${{ matrix.devs }}
+          RUST_VER: ${{ matrix.rust }}
+        run: ./programlab/stage.sh "${{ matrix.task }}" "${{ matrix.repo }}" "${{ matrix.commit }}" "${{ matrix.kind }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.task }}
+          path: out/
+          if-no-files-found: ignore
