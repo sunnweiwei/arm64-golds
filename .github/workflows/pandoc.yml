@@ -1,0 +1,14 @@
+name: pandoc-arm64
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-22.04-arm
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the gold in ubuntu:22.04 arm64
+        run: docker run --rm -v "$PWD:/build" ubuntu:22.04 bash /build/pandoc/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pandoc-gold-arm64
+          path: pandoc/out/
