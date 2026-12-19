@@ -1,20 +1,38 @@
 [
  {
-  "task": "musicplayerdaemon__ncmpc.63e2c37",
-  "repo": "MusicPlayerDaemon/ncmpc",
-  "commit": "63e2c3741c1da831c855471e63e041f4d8a6b226",
-  "kind": "cpp",
-  "devs": "libtool-dev",
-  "rust": "",
-  "extra": "STATIC=1 MESON_FLAGS=--prefix=/usr"
+  "task": "timvisee__prs.707b041",
+  "repo": "timvisee/prs",
+  "commit": "707b0413e6fab07b100f741308eef63c0ddcdbfe",
+  "kind": "rs",
+  "devs": "libglib2.0-dev libgtk-3-dev",
+  "rust": "1.88.0",
+  "extra": ""
  },
  {
-  "task": "twogood__unshield.51de441",
-  "repo": "twogood/unshield",
-  "commit": "51de441ba6893f11026d4671ccef9e8e2a4634fa",
+  "task": "ikatson__rqbit.00b9748",
+  "repo": "ikatson/rqbit",
+  "commit": "00b97485160ff5b5aa2b379ea0815d568ec665f0",
+  "kind": "rs",
+  "devs": "npm",
+  "rust": "1.85.1",
+  "extra": ""
+ },
+ {
+  "task": "nu774__fdkaac.057f832",
+  "repo": "nu774/fdkaac",
+  "commit": "057f83220a14a1297559b01e7884d7693a3fce29",
   "kind": "cpp",
-  "devs": "libtool-dev",
+  "devs": "libtool-dev libfdk-aac-dev",
   "rust": "",
-  "extra": "STATIC=1 CMAKE_FLAGS=-DBUILD_STATIC=ON"
+  "extra": ""
+ },
+ {
+  "task": "zaghaghi__openapi-tui.0128f31",
+  "repo": "zaghaghi/openapi-tui",
+  "commit": "0128f314c18f0e551930b18419f99de95919f8e5",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "SOURCE_DATE_EPOCH=1781956800"
  }
 ]
