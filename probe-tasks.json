@@ -1,0 +1,258 @@
+[
+{
+"task": "ahoy-cli__ahoy.85b1db1",
+"ref": "docker.io/sunnweiwei/programlab-arm64:ahoy-cli__ahoy.85b1db1"
+},
+{
+"task": "andrewpillar__req.342e1b8",
+"ref": "docker.io/sunnweiwei/programlab-arm64:andrewpillar__req.342e1b8"
+},
+{
+"task": "anse1__sqlsmith.e794141",
+"ref": "docker.io/sunnweiwei/programlab-arm64:anse1__sqlsmith.e794141"
+},
+{
+"task": "blechschmidt__massdns.ca81141",
+"ref": "docker.io/sunnweiwei/programlab-arm64:blechschmidt__massdns.ca81141"
+},
+{
+"task": "checkmarx__2ms.e2fafb4",
+"ref": "docker.io/sunnweiwei/programlab-arm64:checkmarx__2ms.e2fafb4"
+},
+{
+"task": "esimov__diagram.2cf2c5c",
+"ref": "docker.io/sunnweiwei/programlab-arm64:esimov__diagram.2cf2c5c"
+},
+{
+"task": "fabianishere__brainfuck.5941523",
+"ref": "docker.io/sunnweiwei/programlab-arm64:fabianishere__brainfuck.5941523"
+},
+{
+"task": "ferronweb__ferron.1ec861e",
+"ref": "docker.io/sunnweiwei/programlab-arm64:ferronweb__ferron.1ec861e"
+},
+{
+"task": "filips123__pwasforfirefox.e5b03c7",
+"ref": "docker.io/sunnweiwei/programlab-arm64:filips123__pwasforfirefox.e5b03c7"
+},
+{
+"task": "filosottile__mkcert.2a46726",
+"ref": "docker.io/sunnweiwei/programlab-arm64:filosottile__mkcert.2a46726"
+},
+{
+"task": "fullstorydev__grpcui.f37b6d5",
+"ref": "docker.io/sunnweiwei/programlab-arm64:fullstorydev__grpcui.f37b6d5"
+},
+{
+"task": "fullstorydev__grpcurl.d00c281",
+"ref": "docker.io/sunnweiwei/programlab-arm64:fullstorydev__grpcurl.d00c281"
+},
+{
+"task": "git-pkgs__git-pkgs.79854c4",
+"ref": "docker.io/sunnweiwei/programlab-arm64:git-pkgs__git-pkgs.79854c4"
+},
+{
+"task": "github__cmark-gfm.587a12b",
+"ref": "docker.io/sunnweiwei/programlab-arm64:github__cmark-gfm.587a12b"
+},
+{
+"task": "gotestyourself__gotestsum.c4a0df2",
+"ref": "docker.io/sunnweiwei/programlab-arm64:gotestyourself__gotestsum.c4a0df2"
+},
+{
+"task": "grafana__tanka.1773884",
+"ref": "docker.io/sunnweiwei/programlab-arm64:grafana__tanka.1773884"
+},
+{
+"task": "hashicorp__serf.93c69c0",
+"ref": "docker.io/sunnweiwei/programlab-arm64:hashicorp__serf.93c69c0"
+},
+{
+"task": "hhatto__gocloc.f593d50",
+"ref": "docker.io/sunnweiwei/programlab-arm64:hhatto__gocloc.f593d50"
+},
+{
+"task": "johnnymorganz__stylua.5ae6e7a",
+"ref": "docker.io/sunnweiwei/programlab-arm64:johnnymorganz__stylua.5ae6e7a"
+},
+{
+"task": "josephburnett__jd.e37eef0",
+"ref": "docker.io/sunnweiwei/programlab-arm64:josephburnett__jd.e37eef0"
+},
+{
+"task": "jotaen__klog.7a4f7b6",
+"ref": "docker.io/sunnweiwei/programlab-arm64:jotaen__klog.7a4f7b6"
+},
+{
+"task": "julien040__gut.2a046fb",
+"ref": "docker.io/sunnweiwei/programlab-arm64:julien040__gut.2a046fb"
+},
+{
+"task": "kashav__fsql.5948037",
+"ref": "docker.io/sunnweiwei/programlab-arm64:kashav__fsql.5948037"
+},
+{
+"task": "kimwalisch__primesieve.9a67607",
+"ref": "docker.io/sunnweiwei/programlab-arm64:kimwalisch__primesieve.9a67607"
+},
+{
+"task": "knik0__faac.79329ef",
+"ref": "docker.io/sunnweiwei/programlab-arm64:knik0__faac.79329ef"
+},
+{
+"task": "knurling-rs__flip-link.a1f86a2",
+"ref": "docker.io/sunnweiwei/programlab-arm64:knurling-rs__flip-link.a1f86a2"
+},
+{
+"task": "lighttpd__weighttp.7eb9b9c",
+"ref": "docker.io/sunnweiwei/programlab-arm64:lighttpd__weighttp.7eb9b9c"
+},
+{
+"task": "llnl__zfp.f40868a",
+"ref": "docker.io/sunnweiwei/programlab-arm64:llnl__zfp.f40868a"
+},
+{
+"task": "maskray__ccls.344e2e6",
+"ref": "docker.io/sunnweiwei/programlab-arm64:maskray__ccls.344e2e6"
+},
+{
+"task": "mazznoer__lolcrab.e023326",
+"ref": "docker.io/sunnweiwei/programlab-arm64:mazznoer__lolcrab.e023326"
+},
+{
+"task": "mitmaro__git-interactive-rebase-tool.30c7199",
+"ref": "docker.io/sunnweiwei/programlab-arm64:mitmaro__git-interactive-rebase-tool.30c7199"
+},
+{
+"task": "mity__md4c.472c417",
+"ref": "docker.io/sunnweiwei/programlab-arm64:mity__md4c.472c417"
+},
+{
+"task": "mokeyish__smartdns-rs.ab5ba66",
+"ref": "docker.io/sunnweiwei/programlab-arm64:mokeyish__smartdns-rs.ab5ba66"
+},
+{
+"task": "musicplayerdaemon__ncmpc.63e2c37",
+"ref": "docker.io/sunnweiwei/programlab-arm64:musicplayerdaemon__ncmpc.63e2c37"
+},
+{
+"task": "nanomsg__nanomsg.ccd7f20",
+"ref": "docker.io/sunnweiwei/programlab-arm64:nanomsg__nanomsg.ccd7f20"
+},
+{
+"task": "notroj__cadaver.9e10bab",
+"ref": "docker.io/sunnweiwei/programlab-arm64:notroj__cadaver.9e10bab"
+},
+{
+"task": "numtide__treefmt.7ab41ba",
+"ref": "docker.io/sunnweiwei/programlab-arm64:numtide__treefmt.7ab41ba"
+},
+{
+"task": "oj__gobuster.e8410ca",
+"ref": "docker.io/sunnweiwei/programlab-arm64:oj__gobuster.e8410ca"
+},
+{
+"task": "pimalaya__himalaya.1b70c4e",
+"ref": "docker.io/sunnweiwei/programlab-arm64:pimalaya__himalaya.1b70c4e"
+},
+{
+"task": "pipelight__pipelight.376db3f",
+"ref": "docker.io/sunnweiwei/programlab-arm64:pipelight__pipelight.376db3f"
+},
+{
+"task": "praetorian-inc__noseyparker.61fa4ca",
+"ref": "docker.io/sunnweiwei/programlab-arm64:praetorian-inc__noseyparker.61fa4ca"
+},
+{
+"task": "psastras__sarif-rs.c1a2c24",
+"ref": "docker.io/sunnweiwei/programlab-arm64:psastras__sarif-rs.c1a2c24"
+},
+{
+"task": "raspi__heksa.045ea33",
+"ref": "docker.io/sunnweiwei/programlab-arm64:raspi__heksa.045ea33"
+},
+{
+"task": "rgf-team__rgf.3a4b33a",
+"ref": "docker.io/sunnweiwei/programlab-arm64:rgf-team__rgf.3a4b33a"
+},
+{
+"task": "roswell__roswell.aac28aa",
+"ref": "docker.io/sunnweiwei/programlab-arm64:roswell__roswell.aac28aa"
+},
+{
+"task": "sachaos__viddy.eee2ff2",
+"ref": "docker.io/sunnweiwei/programlab-arm64:sachaos__viddy.eee2ff2"
+},
+{
+"task": "securego__gosec.9e6a984",
+"ref": "docker.io/sunnweiwei/programlab-arm64:securego__gosec.9e6a984"
+},
+{
+"task": "shenwei356__rush.5e1d44e",
+"ref": "docker.io/sunnweiwei/programlab-arm64:shenwei356__rush.5e1d44e"
+},
+{
+"task": "softmotions__ejdb.bc370d1",
+"ref": "docker.io/sunnweiwei/programlab-arm64:softmotions__ejdb.bc370d1"
+},
+{
+"task": "standardese__standardese.0b23537",
+"ref": "docker.io/sunnweiwei/programlab-arm64:standardese__standardese.0b23537"
+},
+{
+"task": "static-web-server__static-web-server.dd383af",
+"ref": "docker.io/sunnweiwei/programlab-arm64:static-web-server__static-web-server.dd383af"
+},
+{
+"task": "swaggo__swag.f676981",
+"ref": "docker.io/sunnweiwei/programlab-arm64:swaggo__swag.f676981"
+},
+{
+"task": "tavianator__bfs.605e1f1",
+"ref": "docker.io/sunnweiwei/programlab-arm64:tavianator__bfs.605e1f1"
+},
+{
+"task": "tillitis__tkey-ssh-agent.1bb627f",
+"ref": "docker.io/sunnweiwei/programlab-arm64:tillitis__tkey-ssh-agent.1bb627f"
+},
+{
+"task": "tkuchiki__alp.971c46c",
+"ref": "docker.io/sunnweiwei/programlab-arm64:tkuchiki__alp.971c46c"
+},
+{
+"task": "tsl0922__ttyd.40e79c7",
+"ref": "docker.io/sunnweiwei/programlab-arm64:tsl0922__ttyd.40e79c7"
+},
+{
+"task": "twogood__unshield.51de441",
+"ref": "docker.io/sunnweiwei/programlab-arm64:twogood__unshield.51de441"
+},
+{
+"task": "umlx5h__gtrash.460e0b7",
+"ref": "docker.io/sunnweiwei/programlab-arm64:umlx5h__gtrash.460e0b7"
+},
+{
+"task": "watchexec__watchexec.9b7fed6",
+"ref": "docker.io/sunnweiwei/programlab-arm64:watchexec__watchexec.9b7fed6"
+},
+{
+"task": "wilfred__difftastic.90a0f1b",
+"ref": "docker.io/sunnweiwei/programlab-arm64:wilfred__difftastic.90a0f1b"
+},
+{
+"task": "yhirose__cpp-peglib.c5afb20",
+"ref": "docker.io/sunnweiwei/programlab-arm64:yhirose__cpp-peglib.c5afb20"
+},
+{
+"task": "zaghaghi__openapi-tui.0128f31",
+"ref": "docker.io/sunnweiwei/programlab-arm64:zaghaghi__openapi-tui.0128f31"
+},
+{
+"task": "zizmorcore__zizmor.b50d8f6",
+"ref": "docker.io/sunnweiwei/programlab-arm64:zizmorcore__zizmor.b50d8f6"
+},
+{
+"task": "zxilly__go-size-analyzer.afd50ec",
+"ref": "docker.io/sunnweiwei/programlab-arm64:zxilly__go-size-analyzer.afd50ec"
+}
+]

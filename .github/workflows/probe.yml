@@ -1,0 +1,17 @@
+name: probe-arm64
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-22.04-arm
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 programlab/probe.py probe-tasks.json ${{ matrix.chunk }} 8 probe-${{ matrix.chunk }}.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe-${{ matrix.chunk }}
+          path: probe-${{ matrix.chunk }}.jsonl
