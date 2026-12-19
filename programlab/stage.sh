@@ -5,7 +5,7 @@ set -euo pipefail
 task=$1 repo=$2 commit=$3 kind=$4
 mkdir -p ctx out
 curl -fsSL "https://huggingface.co/datasets/Program-Lab/ProgramLab/resolve/main/build/contexts/$task.tar.gz" | tar xz -C ctx
-printf '#!/bin/sh\n' > ctx/executable
+rm -f ctx/executable && printf '#!/bin/sh\n' > ctx/executable
 grep -q '^FROM pgym/base:v6$' ctx/Dockerfile
 sed -i 's#^FROM pgym/base:v6$#FROM sunnweiwei/pgym-base:v6-arm64#' ctx/Dockerfile
 docker build -q -t stage ctx
