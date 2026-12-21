@@ -12,6 +12,7 @@ if [ -n "${DEVS:-}" ]; then
   for p in $DEVS; do apt-get install -y -qq --no-install-recommends $p >/dev/null 2>&1; done
 fi
 [ -z "${BUILD_DIR:-}" ] || cd "$BUILD_DIR"  # the x86 gold's project inside a multi-project repo (rgf: RGF/)
+[ "${AUTOTOOLS:-}" = 1 ] && rm -f CMakeLists.txt  # the CMake build makes only a library (cava: cavacore)
 touch /tmp/mark; sleep 1
 J=-j16
 root=; for f in CMakeLists.txt meson.build configure configure.ac autogen.sh Makefile makefile; do [ -e "$f" ] && root=1; done

@@ -1,6 +1,5 @@
 [
- {"task": "aloxaf__silicon.1b7c8bc", "repo": "Aloxaf/silicon", "commit": "adf96cb7a79f90f038c2ef6a219e4579b3d445fd", "kind": "rs", "devs": "libharfbuzz-dev libfontconfig1-dev libxcb1-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libfreetype6-dev", "rust": "1.92.0", "extra": ""},
- {"task": "crytic__caracal.1a4ccb0", "repo": "crytic/caracal", "commit": "2267d5d514530e8a187732f1ca3e249c2997b6b6", "kind": "rs", "devs": "", "rust": "1.92.0", "extra": ""},
- {"task": "feel-ix-343__markdown-oxide.a27868b", "repo": "Feel-ix-343/markdown-oxide", "commit": "cbee04a33366f0f33134f958fcbf41fe73a5e84c", "kind": "rs", "devs": "", "rust": "1.81.0", "extra": ""},
- {"task": "tweag__topiary.ee35a6e", "repo": "tweag/topiary", "commit": "75ce8324ebaef45e00a964f110ed18ca3ed80235", "kind": "rs", "devs": "", "rust": "1.92.0", "extra": ""}
+ {"task": "icculus__physfs.eb3383b", "repo": "icculus/physfs", "commit": "eb3383b532c5f74bfeb42ec306ba2cf80eed988c", "kind": "cpp", "devs": "", "rust": "", "extra": "STATIC=1 CMAKE_FLAGS=-DPHYSFS_BUILD_SHARED=OFF -DPHYSFS_BUILD_TEST=ON"},
+ {"task": "libusb__hidapi.d6b2a97", "repo": "libusb/hidapi", "commit": "d6b2a974608dec3b76fb1e36c189f22b9cf3650c", "kind": "cpp", "devs": "libudev-dev", "rust": "", "extra": "STATIC=1 CMAKE_FLAGS=-DHIDAPI_BUILD_HIDTEST=ON -DHIDAPI_WITH_LIBUSB=OFF"},
+ {"task": "karlstav__cava.15f8986", "repo": "karlstav/cava", "commit": "15f89867908fa66baaaec8d4b9a2d684a329a0fb", "kind": "cpp", "devs": "autoconf-archive libtool pkg-config libasound2-dev libpipewire-0.3-dev libpulse-dev libfftw3-dev libncursesw5-dev libiniparser-dev", "rust": "", "extra": "AUTOTOOLS=1"}
 ]
