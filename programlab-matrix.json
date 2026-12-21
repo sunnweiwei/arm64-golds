@@ -1,5 +1,1532 @@
 [
- {"task": "icculus__physfs.eb3383b", "repo": "icculus/physfs", "commit": "eb3383b532c5f74bfeb42ec306ba2cf80eed988c", "kind": "cpp", "devs": "", "rust": "", "extra": "STATIC=1 CMAKE_FLAGS=-DPHYSFS_BUILD_SHARED=OFF -DPHYSFS_BUILD_TEST=ON"},
- {"task": "libusb__hidapi.d6b2a97", "repo": "libusb/hidapi", "commit": "d6b2a974608dec3b76fb1e36c189f22b9cf3650c", "kind": "cpp", "devs": "libudev-dev", "rust": "", "extra": "STATIC=1 CMAKE_FLAGS=-DHIDAPI_BUILD_HIDTEST=ON -DHIDAPI_WITH_LIBUSB=OFF"},
- {"task": "karlstav__cava.15f8986", "repo": "karlstav/cava", "commit": "15f89867908fa66baaaec8d4b9a2d684a329a0fb", "kind": "cpp", "devs": "autoconf-archive libtool pkg-config libasound2-dev libpipewire-0.3-dev libpulse-dev libfftw3-dev libncursesw5-dev libiniparser-dev", "rust": "", "extra": "AUTOTOOLS=1"}
+ {
+  "task": "abishekvashok__cmatrix.5c082c6",
+  "repo": "abishekvashok/cmatrix",
+  "commit": "5c082c64a1296859a11bee60c8c086655953a416",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "agourlay__zip-password-finder.704700d",
+  "repo": "agourlay/zip-password-finder",
+  "commit": "704700d16845d73063195f1f0e3e328d353df131",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ajeetdsouza__zoxide.67ca1bc",
+  "repo": "ajeetdsouza/zoxide",
+  "commit": "67ca1bc9592854dd4957b8b02f16292638475659",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "alexpovel__srgn.89f943b",
+  "repo": "alexpovel/srgn",
+  "commit": "89f943bb77bad6bc9644b679c0e5c2450bbea970",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "altdesktop__i3-style.f93821b",
+  "repo": "altdesktop/i3-style",
+  "commit": "f93821b239667cb4ecff41e6ad9632da0b5aaa50",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ammarabouzor__tui-journal.2b4540d",
+  "repo": "AmmarAbouZor/tui-journal",
+  "commit": "2b4540d10c57ca8364fb59be0dce1c4cb9c65326",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "anordal__shellharden.6a6ffd4",
+  "repo": "anordal/shellharden",
+  "commit": "6a6ffd42f6a9d8b558d479346d09233ae5e7a2ae",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "arq5x__bedtools2.dd57059",
+  "repo": "arq5x/bedtools2",
+  "commit": "dd570590d216595dd1d1fea818bae84a5ff960ed",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "arthursonzogni__json-tui.17a22b6",
+  "repo": "ArthurSonzogni/json-tui",
+  "commit": "17a22b6720878df9ab16834fb254308da4ae04af",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ast-grep__ast-grep.dde0fe0",
+  "repo": "ast-grep/ast-grep",
+  "commit": "dde0fe0855b9985cb89fc73233da1f4ca6121e33",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.96.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "astro__deadnix.d590041",
+  "repo": "astro/deadnix",
+  "commit": "d590041677add62267bef35ddec63cd9402d3505",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "axodotdev__oranda.27d60c7",
+  "repo": "axodotdev/oranda",
+  "commit": "27d60c78f8f73c1f2124b42caab4cea7232a2c37",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.78.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "bellard__quickjs.d7ae12a",
+  "repo": "bellard/quickjs",
+  "commit": "d7ae12ae71dfd6ab2997527d295014a8996fa0f9",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "bensadeh__tailspin.6278437",
+  "repo": "bensadeh/tailspin",
+  "commit": "6278437c3d28f2e95201f3b0c8a471b8668eed5b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.96.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "blacknon__hwatch.edfcb62",
+  "repo": "blacknon/hwatch",
+  "commit": "edfcb629bea6487880d9b9971814d09702077665",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "blake3-team__blake3.15e83a5",
+  "repo": "BLAKE3-team/BLAKE3",
+  "commit": "15e83a54e9f3e3b595487bb18ba305c7da81ed69",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "bootandy__dust.62bf1e1",
+  "repo": "bootandy/dust",
+  "commit": "62bf1e14de73b14bdf5c691be29e6dcc4de352aa",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "brocode__fblog.3b54330",
+  "repo": "brocode/fblog",
+  "commit": "3b5433063f92647b46d54610b89723453159bbf4",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "burntsushi__ripgrep.3b7fd44",
+  "repo": "BurntSushi/ripgrep",
+  "commit": "3b7fd442a6f3aa73f650e763d7cbb902c03d700e",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "byron__dua-cli.8570c15",
+  "repo": "Byron/dua-cli",
+  "commit": "8570c1543e3cd0983725f6e1938bf3e73442678a",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "canop__broot.d6c798e",
+  "repo": "Canop/broot",
+  "commit": "d6c798edbd136dbe5b67566ad74a7daa97e8ae49",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "canop__rhit.ae90bcb",
+  "repo": "Canop/rhit",
+  "commit": "ae90bcb7bac7a3558dfad90b3e97d8a1955f18dd",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "chirlu__sox.42b3557",
+  "repo": "chirlu/sox",
+  "commit": "42b3557e13e0fe01a83465b672d89faddbe65f49",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "chmln__handlr.90e78ba",
+  "repo": "chmln/handlr",
+  "commit": "90e78ba92d0355cb523abf268858f3123fd81238",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "chmln__sd.87d1ba5",
+  "repo": "chmln/sd",
+  "commit": "87d1ba5b3401329a07c1874e49a822026e1cbf3f",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "clog-tool__clog-cli.7066cba",
+  "repo": "clog-tool/clog-cli",
+  "commit": "7066cba2bcbaea0f62ea22c320d48dac20f36a38",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "cmatsuoka__figlet.202a0a8",
+  "repo": "cmatsuoka/figlet",
+  "commit": "202a0a8110650a943f1125f536b3bb455cf72ee1",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "codesnap-rs__codesnap.f81e4f3",
+  "repo": "codesnap-rs/codesnap",
+  "commit": "f81e4f3cc1e7db1bd13f4f6ee5bf8f124c3ada9a",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "cordx56__rustowl.655bc5c",
+  "repo": "cordx56/rustowl",
+  "commit": "655bc5c37e59156954fa9af3e6466602e7dfa814",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.89.0-nightly",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "crowdagger__crowbook.ea214d7",
+  "repo": "crowdagger/crowbook",
+  "commit": "ea214d75469357d305594e879124c57af9843849",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "cslarsen__jp2a.61d205f",
+  "repo": "cslarsen/jp2a",
+  "commit": "61d205f6959d88e0cc8d8879fe7d66eb0932ecca",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "dalance__amber.69a0f52",
+  "repo": "dalance/amber",
+  "commit": "69a0f52c9688e88a0eb537c2cf17084714eb02e6",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "dandavison__delta.acd758f",
+  "repo": "dandavison/delta",
+  "commit": "acd758f7a08df6c2ac5542a2c5a4034c664a9ed8",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "danmar__cppcheck.0a5b103",
+  "repo": "danmar/cppcheck",
+  "commit": "0a5b103a7783be2691d162c8613cc4439db0685a",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "doxygen__doxygen.966d98e",
+  "repo": "doxygen/doxygen",
+  "commit": "966d98e54491461ecd27b7427caa360006d8fa59",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "drew-alleman__datasurgeon.d257cee",
+  "repo": "Drew-Alleman/DataSurgeon",
+  "commit": "d257ceee6ab40a924fe55b1f2b6a5c18688fe43c",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ducaale__xh.4a6e44f",
+  "repo": "ducaale/xh",
+  "commit": "4a6e44fcb562126959c54ca33b673cf7d707a63e",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "duckdb__duckdb.bdb65ec",
+  "repo": "duckdb/duckdb",
+  "commit": "bdb65ece8cb0d8686e78b019539652ecd626011a",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ecumene__rust-sloth.051c559",
+  "repo": "ecumene/rust-sloth",
+  "commit": "051c5599bb49a2504789ea92c884b988d85e816d",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ekzhang__bore.8e059cd",
+  "repo": "ekzhang/bore",
+  "commit": "8e059cdaf993d25d92080a2b28a71949a4545d03",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "elkowar__pipr.fae0b17",
+  "repo": "elkowar/pipr",
+  "commit": "fae0b17f17b9e8cef93609469fc030bb92ea2043",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "epistates__treemd.825c6dd",
+  "repo": "Epistates/treemd",
+  "commit": "825c6ddc5cbe71d52252107abeff570ab97e0ca0",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "eradman__entr.8e2e8b4",
+  "repo": "eradman/entr",
+  "commit": "8e2e8b413a491ae74807220ac1a21ad1f5566d61",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "esubaalew__run.0fb9dec",
+  "repo": "Esubaalew/run",
+  "commit": "0fb9dec5f5ab862ec7edf13f5b5ccf0cc87f3a79",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "eudoxia0__hashcards.48aa136",
+  "repo": "eudoxia0/hashcards",
+  "commit": "48aa1367ae992fcf849c5eceb4ada3b9936f5e0e",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "facebook__zstd.1168da0",
+  "repo": "facebook/zstd",
+  "commit": "1168da0e567960d50cba1b58c9b0ba047ece4733",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "facebookresearch__fasttext.1142dc4",
+  "repo": "facebookresearch/fastText",
+  "commit": "1142dc4c4ecbc19cc16eee5cdd28472e689267e6",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ffmpeg__ffmpeg.360a402",
+  "repo": "FFmpeg/FFmpeg",
+  "commit": "360a4025fb2582d52d871ea2129d6b659598bb49",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "foriequal0__git-trim.07c2f50",
+  "repo": "foriequal0/git-trim",
+  "commit": "07c2f508308a4a59dfb333969518d02f8e328983",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ggreer__the_silver_searcher.a61f178",
+  "repo": "ggreer/the_silver_searcher",
+  "commit": "a61f1780b64266587e7bc30f0f5f71c6cca97c0f",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "git-bahn__git-graph.87b4473",
+  "repo": "git-bahn/git-graph",
+  "commit": "87b4473aed75eb908bff600c2e77f1f577b660bb",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "google__brotli.b3dc9cc",
+  "repo": "google/brotli",
+  "commit": "b3dc9ccd61129984c6a4c2d572c99ae181f0dc3c",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "gromacs__gromacs.665ea4c",
+  "repo": "gromacs/gromacs",
+  "commit": "665ea4ca703128d057f978d9d2f99871aa816618",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "halitechallenge__halite.822cfb6",
+  "repo": "HaliteChallenge/Halite",
+  "commit": "822cfb6938437ae8fd607dc5cc0d1b5a62394289",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "hatoo__oha.8dc6349",
+  "repo": "hatoo/oha",
+  "commit": "8dc63499f84b3116652987dac711eca687ccc2fd",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "hpjansson__chafa.dd4d4c1",
+  "repo": "hpjansson/chafa",
+  "commit": "dd4d4c1956ba0978eef89b00aa3bfebafc1d9428",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "htop-dev__htop.523600b",
+  "repo": "htop-dev/htop",
+  "commit": "523600b069d86ce3aea42a627ba9fa0f9c2fcd27",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "hush-shell__hush.560c33a",
+  "repo": "hush-shell/hush",
+  "commit": "560c33a2dc8bf967b4fb0c80e3f18ca8934615ff",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ip7z__7zip.839151e",
+  "repo": "ip7z/7zip",
+  "commit": "839151eaaad24771892afaae6bac690e31e58384",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ismaelgv__rnr.fc0733b",
+  "repo": "ismaelgv/rnr",
+  "commit": "fc0733ba070e8e91565d7868757e0f753ff7bf92",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "isona__dirble.e2dea9f",
+  "repo": "Isona/dirble",
+  "commit": "e2dea9f16dee2ba208b455f6fa61ca109bf9de2b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ivanceras__svgbob.6d00ad9",
+  "repo": "ivanceras/svgbob",
+  "commit": "6d00ad9b1b091eb08f0a149cc58d1abf24a30859",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "jarun__nnn.cb2c535",
+  "repo": "jarun/nnn",
+  "commit": "cb2c5353dc8130eb533fc96bc4fbcc1be7e8c36b",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "jhspetersson__fselect.c3559ca",
+  "repo": "jhspetersson/fselect",
+  "commit": "c3559ca7d25c2f816daedfeacec08de1527a62b3",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "jonas__tig.8334123",
+  "repo": "jonas/tig",
+  "commit": "833412390050bd733e89c543944d746343007543",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "jqlang__jq.b33a763",
+  "repo": "jqlang/jq",
+  "commit": "b33a7634ba34ffa7ce7368cc0ebf5ca40b54c7e6",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "jrnxf__thokr.09375ef",
+  "repo": "jrnxf/thokr",
+  "commit": "09375efb2e7c7adc1af169c7ee491a443461cefc",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "kaushiksrini__parqeye.8072121",
+  "repo": "kaushiksrini/parqeye",
+  "commit": "8072121de95a2a5ccd052b4049b646d25df0a0cb",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "konradsz__igrep.aa75630",
+  "repo": "konradsz/igrep",
+  "commit": "aa756303e3ce8c271e15db0c585e23fd9a841829",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ksxgithub__parallel-disk-usage.96978ed",
+  "repo": "KSXGitHub/parallel-disk-usage",
+  "commit": "96978ed19a4506237553af2a14cffd7ca01cc121",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.89.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "kyoheiu__felix.95df390",
+  "repo": "kyoheiu/felix",
+  "commit": "95df390d883c5bd709ffb252249e78af2082d5a3",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "lfos__calcurse.49180d5",
+  "repo": "lfos/calcurse",
+  "commit": "49180d5537edb53ccd0d784a782e32816750323a",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "lh3__seqtk.94e7070",
+  "repo": "lh3/seqtk",
+  "commit": "94e707082d39b0a038f234df676e32d9802c0dc7",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "lua__lua.c6b4848",
+  "repo": "lua/lua",
+  "commit": "c6b484823806e08e1756b1a6066a3ace6f080fae",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "luajit__luajit.a553b3d",
+  "repo": "LuaJIT/LuaJIT",
+  "commit": "a553b3de243b1ae07bdb21da4bdab77148793f76",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "lymphatus__caesium-clt.a529b2e",
+  "repo": "Lymphatus/caesium-clt",
+  "commit": "a529b2e31c5e0714131e33869c54ecaa4b18d910",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "lz4__lz4.1519f46",
+  "repo": "lz4/lz4",
+  "commit": "1519f46a3a11f312be8f5796e8fa4779140277f0",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "madler__pigz.fe4894f",
+  "repo": "madler/pigz",
+  "commit": "fe4894f57739e3039a2ffc2a2a360d35e19bacbe",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "mgdm__htmlq.6e31bc8",
+  "repo": "mgdm/htmlq",
+  "commit": "6e31bc814332b2521f0316d0ed9bf0a1c521b6e6",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "miserlou__loop.209927c",
+  "repo": "Miserlou/Loop",
+  "commit": "209927c4bd02cc801c336353d8fcea32dfad1fd6",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "mkj__dropbear.75f699b",
+  "repo": "mkj/dropbear",
+  "commit": "75f699bfe2c234418056776c4d9f651a07a76de6",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "mookid__diffr.2152742",
+  "repo": "mookid/diffr",
+  "commit": "2152742e90520c5be32fbec3fbbfe670f3b7929b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "nachoparker__dutree.44e877d",
+  "repo": "nachoparker/dutree",
+  "commit": "44e877d148f29ae68e44b5553018f2096087d90b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "nikoladucak__caps-log.2cf2d1e",
+  "repo": "NikolaDucak/caps-log",
+  "commit": "2cf2d1e8ef0c80806799cdc9ce830b5ce169ec60",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "nikolassv__bartib.6b9b5ce",
+  "repo": "nikolassv/bartib",
+  "commit": "6b9b5ce90d927992164e2faef55bce717b7c3427",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ninja-build__ninja.cc60300",
+  "repo": "ninja-build/ninja",
+  "commit": "cc60300ab94dae9bb28fece3c9b7c397235b17de",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "nukesor__pueue.8b9d6fe",
+  "repo": "Nukesor/pueue",
+  "commit": "8b9d6fef81996a48db8087a7e92db1cce6cbc0ba",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "nuta__nsh.bdd0702",
+  "repo": "nuta/nsh",
+  "commit": "bdd07024661dfa503b248ae46c363783d12fbad1",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "o2sh__onefetch.e5958ce",
+  "repo": "o2sh/onefetch",
+  "commit": "e5958cec1e5d17d72405f1c96cf30ae1e2defa16",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ogham__dog.721440b",
+  "repo": "ogham/dog",
+  "commit": "721440b12ef01a812abe5dc6ced69af6e221fad5",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "oppiliappan__eva.41ae245",
+  "repo": "oppiliappan/eva",
+  "commit": "41ae2455085c10978c5d93be4e6b139682396eb0",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "oppiliappan__statix.e9df54c",
+  "repo": "oppiliappan/statix",
+  "commit": "e9df54ce918457f151d2e71993edeca1a7af0132",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "orf__gping.26eb5b9",
+  "repo": "orf/gping",
+  "commit": "26eb5b914b1d90d75ebf23c3a9ae8ee3ebd6f217",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "osgeo__gdal.0847f12",
+  "repo": "OSGeo/gdal",
+  "commit": "0847f1219b7d2856582d70e26dff1699c3c4b239",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "osgeo__proj.75d455c",
+  "repo": "OSGeo/PROJ",
+  "commit": "75d455c663b41179d9dc02e528d59c107d7ee45e",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "paradigmxyz__solar.5190d0e",
+  "repo": "paradigmxyz/solar",
+  "commit": "5190d0eae411ef7592a98d4bc023aaab541a2575",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "parcel-bundler__lightningcss.aa2ed1e",
+  "repo": "parcel-bundler/lightningcss",
+  "commit": "aa2ed1e3179f4292047608df604ef4c12bab3f80",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "pemistahl__grex.fa3e8ed",
+  "repo": "pemistahl/grex",
+  "commit": "fa3e8ed71c43ea92f9f0e43ab31e1c82d006d5dd",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "php__php-src.c891263",
+  "repo": "php/php-src",
+  "commit": "c8912639008a89a195a258fc8cb924b5763c6766",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "pier-cli__pier.5e1bde9",
+  "repo": "pier-cli/pier",
+  "commit": "5e1bde983cb7d5ae2c8d2c4568be9faf5aece3d5",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.82.0-nightly",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "pls-rs__pls.4e1ae50",
+  "repo": "pls-rs/pls",
+  "commit": "4e1ae500be8e81ce1d013b7e9b56c5b70354843b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "quinn-rs__quinn.bb359cc",
+  "repo": "quinn-rs/quinn",
+  "commit": "bb359ccd7dfbc18b472bcb61e6800be6dc886264",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rbakbashev__elfcat.52f8cc7",
+  "repo": "rbakbashev/elfcat",
+  "commit": "52f8cc7045887840271cbdd848da69efe7482ea6",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rcoh__angle-grinder.9c2fc88",
+  "repo": "rcoh/angle-grinder",
+  "commit": "9c2fc8846d7e950160579ef0b2d7ca56a76688e9",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rhysd__kiro-editor.4157485",
+  "repo": "rhysd/kiro-editor",
+  "commit": "41574855cd745db168aeb3533921c1be00fd203d",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "riquito__tuc.16fb471",
+  "repo": "riquito/tuc",
+  "commit": "16fb471108af4be9f950bc2c2f4b81bd81425d2f",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "robertdavidgraham__masscan.b99d433",
+  "repo": "robertdavidgraham/masscan",
+  "commit": "b99d433505f942fb384516553442c15322efc472",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rochacbruno__marmite.7d4bc2d",
+  "repo": "rochacbruno/marmite",
+  "commit": "7d4bc2d9d97f6dedd735892c3c7e80a53b5718d7",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rust-embedded__svd2rust.1760b5e",
+  "repo": "rust-embedded/svd2rust",
+  "commit": "1760b5e3c812b6edb418f6218222d06ee339c59a",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rust-ethereum__ethabi.b1710ad",
+  "repo": "rust-ethereum/ethabi",
+  "commit": "b1710adc18f5b771d2d2519c87248b1ba9430778",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rust-lang__mdbook.37273ba",
+  "repo": "rust-lang/mdBook",
+  "commit": "37273ba8e0f86771b02f3a8a4bd3b0b3d388c573",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "rvben__rumdl.2d75c4d",
+  "repo": "rvben/rumdl",
+  "commit": "2d75c4d3569bd4061e4621c25e527f106ba65905",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.91.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "samtools__samtools.aa823b5",
+  "repo": "samtools/samtools",
+  "commit": "aa823b5a608f33a3e5311dc0eec587dd00661420",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sayanarijit__xplr.1751065",
+  "repo": "sayanarijit/xplr",
+  "commit": "17510651bde9403ecd3903610c61bec2c3e828ae",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sharkdp__bat.f822bd0",
+  "repo": "sharkdp/bat",
+  "commit": "f822bd05cefc34e9eda943122c94880b0a600693",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sharkdp__fd.40d8eb3",
+  "repo": "sharkdp/fd",
+  "commit": "40d8eb30bcade65942308262a1f41a1b7847a1fe",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sharkdp__hexyl.2e26437",
+  "repo": "sharkdp/hexyl",
+  "commit": "2e2643782d6ced9b5ac75596169a79127d8e535a",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sharkdp__hyperfine.327d5f4",
+  "repo": "sharkdp/hyperfine",
+  "commit": "327d5f4d9107141929f67f062bf9ef59f98b7399",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sharkdp__pastel.b60e899",
+  "repo": "sharkdp/pastel",
+  "commit": "b60e89932629b2d162e1ff9f3976a5a0ef1e5db9",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "shashwatah__jot.a92aad8",
+  "repo": "shashwatah/jot",
+  "commit": "a92aad895b0e41971a97159be174334aab2826a9",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sigoden__argc.04a08f1",
+  "repo": "sigoden/argc",
+  "commit": "04a08f119116c1bba5cf3491e054e92b14d286c3",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "simeg__eureka.df3796c",
+  "repo": "simeg/eureka",
+  "commit": "df3796c4b65302f93b338d46ed576e61d75b0b45",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sirwart__ripsecrets.34c9e03",
+  "repo": "sirwart/ripsecrets",
+  "commit": "34c9e03cfa9a0b2c4576dcce6bd624e743c1c355",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sitkevij__hex.61ae69b",
+  "repo": "sitkevij/hex",
+  "commit": "61ae69b85a4807382b4d9bb1b1f711b20a8d8ce2",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sqlite__sqlite.839433d",
+  "repo": "sqlite/sqlite",
+  "commit": "839433d4571382d1c4f4bfca815de1e8f03ac015",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "sstadick__hck.b66c751",
+  "repo": "sstadick/hck",
+  "commit": "b66c751215d9cbaaabf94827cb9e8e6b9e6b96a4",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.90.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "stacked-git__stgit.430027d",
+  "repo": "stacked-git/stgit",
+  "commit": "430027d67dda84b21fb892660cdbcdaed3bf2a08",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "stranger6667__jsonschema.d52e881",
+  "repo": "Stranger6667/jsonschema",
+  "commit": "d52e88173e471d4b15404e18e4dbd815ba4b1540",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "svenstaro__genact.16f96e3",
+  "repo": "svenstaro/genact",
+  "commit": "16f96e398dae5940efbfa0e0a82599f954b28b91",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "svenstaro__miniserve.8449e8b",
+  "repo": "svenstaro/miniserve",
+  "commit": "8449e8b118ffd61de8df970b56b0796f891e3697",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "tarka__xcp.5e5b448",
+  "repo": "tarka/xcp",
+  "commit": "5e5b448de3d092a0952b730c3d610cc4b908af65",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "tinycc__tinycc.9b8765d",
+  "repo": "tinycc/tinycc",
+  "commit": "9b8765d8baaeb2a16112d68cf9defd4b804b0dc9",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "trasta298__keifu.3331426",
+  "repo": "trasta298/keifu",
+  "commit": "3331426c9c25c06ad3919602e33586041e45c57b",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "tree-sitter__tree-sitter.5e23cca",
+  "repo": "tree-sitter/tree-sitter",
+  "commit": "5e23ccaac2265f85e4ca2ebf4b67ec4be57d0f16",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "tstack__lnav.ee34494",
+  "repo": "tstack/lnav",
+  "commit": "ee344949bb92487133100949e3f8b44983dce6d8",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "tukaani-project__xz.1007bf0",
+  "repo": "tukaani-project/xz",
+  "commit": "1007bf08b5fddf088b3131e692210af4b4b7fd8c",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "typst__typst.88356d0",
+  "repo": "typst/typst",
+  "commit": "88356d0b708393dc96d8dd6ac88d96cc6e190e06",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "unhappychoice__gittype.34b72d0",
+  "repo": "unhappychoice/gittype",
+  "commit": "34b72d0ede7b1398c982523ab5f4b542cc8fe2f9",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "universal-ctags__ctags.243595e",
+  "repo": "universal-ctags/ctags",
+  "commit": "243595eebc1178ac04695524ee5f8356cc28d480",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "wfxr__code-minimap.0ddeea5",
+  "repo": "wfxr/code-minimap",
+  "commit": "0ddeea57e06233a9e436d746afc5034aeb04f722",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "wfxr__csview.8ac4de0",
+  "repo": "wfxr/csview",
+  "commit": "8ac4de0ae4540461fd9e33c13e4b47ba21967995",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.96.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "wgunderwood__tex-fmt.3f1aef6",
+  "repo": "WGUNDERWOOD/tex-fmt",
+  "commit": "3f1aef6220ba2672352fcf9b687816c46ca22739",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "wintermute-cell__ngrrram.8ea13c3",
+  "repo": "wintermute-cell/ngrrram",
+  "commit": "8ea13c31a2758eba37ea5a58d45915d9ca43834e",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "xampprocky__tokei.505d648",
+  "repo": "XAMPPRocky/tokei",
+  "commit": "505d6481c98c9cf411740dcbc6041eca2205cfd7",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "xorg62__tty-clock.f2f847c",
+  "repo": "xorg62/tty-clock",
+  "commit": "f2f847cf2cc2949c8a8b7779a778f366d3743474",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "y2z__monolith.8702e66",
+  "repo": "Y2Z/monolith",
+  "commit": "8702e66fed5bb1b377d6c733f8aff3cdfa9b8dc3",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "yaa110__nomino.f892499",
+  "repo": "yaa110/nomino",
+  "commit": "f892499a81cdc49e696c83ab13c231fed2fced6d",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "yassinebridi__serpl.c48a9d7",
+  "repo": "yassinebridi/serpl",
+  "commit": "c48a9d736292e154db5063f32c3e586a33716f22",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "yoav-lavi__melody.f4af9b4",
+  "repo": "yoav-lavi/melody",
+  "commit": "f4af9b4829555fedb687eb5f6f5755ce3c5ef738",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.82.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "ys-l__flamelens.0b4dc33",
+  "repo": "YS-L/flamelens",
+  "commit": "0b4dc3331422ffca061be48c2e8b6f4057e48152",
+  "kind": "rs",
+  "devs": "",
+  "rust": "1.92.0",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "zevv__duc.a58fa4e",
+  "repo": "zevv/duc",
+  "commit": "a58fa4e681c82d59f03cb4fc2d4b450aa62ec142",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "",
+  "context_base": "https://github.com/sunnweiwei/arm64-golds/releases/download/pb200-contexts-1221"
+ },
+ {
+  "task": "icculus__physfs.eb3383b",
+  "repo": "icculus/physfs",
+  "commit": "eb3383b532c5f74bfeb42ec306ba2cf80eed988c",
+  "kind": "cpp",
+  "devs": "",
+  "rust": "",
+  "extra": "STATIC=1 CMAKE_FLAGS=-DPHYSFS_BUILD_SHARED=OFF -DPHYSFS_BUILD_TEST=ON -DREADLINE_H=READLINE_H-NOTFOUND",
+  "context_base": ""
+ },
+ {
+  "task": "karlstav__cava.15f8986",
+  "repo": "karlstav/cava",
+  "commit": "15f89867908fa66baaaec8d4b9a2d684a329a0fb",
+  "kind": "cpp",
+  "devs": "autoconf-archive libtool pkg-config libasound2-dev libpipewire-0.3-dev libpulse-dev libfftw3-dev libncursesw5-dev libiniparser-dev",
+  "rust": "",
+  "extra": "AUTOTOOLS=1",
+  "context_base": ""
+ }
 ]

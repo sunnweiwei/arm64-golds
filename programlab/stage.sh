@@ -8,7 +8,8 @@ EXTRA_ENV=()  # per-task build inputs: "K=V K=V" (a value may hold spaces only f
 if [ -n "${EXTRA:-}" ]; then
   while IFS= read -r kv; do EXTRA_ENV+=(-e "$kv"); done < <(printf "%s\n" "$EXTRA" | python3 -c "import re,sys; [print(m) for m in re.findall(r\"[A-Z_0-9]+=(?:[^ ]+(?= [A-Z_0-9]+=)|.*)\", sys.stdin.read().strip())]")
 fi
-curl -fsSL "https://huggingface.co/datasets/Program-Lab/ProgramLab/resolve/main/build/contexts/$task.tar.gz" | tar xz -C ctx
+base=${CONTEXT_BASE:-https://huggingface.co/datasets/Program-Lab/ProgramLab/resolve/main/build/contexts}  # ProgramBench: a release
+curl -fsSL "$base/$task.tar.gz" | tar xz -C ctx
 rm -f ctx/executable && printf '#!/bin/sh\n' > ctx/executable
 grep -q '^FROM pgym/base:v6$' ctx/Dockerfile
 sed -i 's#^FROM pgym/base:v6$#FROM sunnweiwei/pgym-base:v6-arm64#' ctx/Dockerfile

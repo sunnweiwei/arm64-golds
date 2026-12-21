@@ -25,6 +25,7 @@ jobs:
           DEVS: ${{ matrix.devs }}
           RUST_VER: ${{ matrix.rust }}
           EXTRA: ${{ matrix.extra }}
+          CONTEXT_BASE: ${{ matrix.context_base }}
         run: ./programlab/stage.sh "${{ matrix.task }}" "${{ matrix.repo }}" "${{ matrix.commit }}" "${{ matrix.kind }}"
       - uses: actions/upload-artifact@v4
         if: always()
